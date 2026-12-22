@@ -1,0 +1,7 @@
+{
+ "version": "0.2.1",
+ "apk": "kagimori-0.2.1.apk",
+ "size": 128067,
+ "sha256": "0aed0ad88f3dcc7f158dc15ec8e2da7ab99fe3472c0cc313cda7ae485cc97228",
+ "notes": "Al aceptar «¿Guardar?» ya se abre la ventana en Android 14 o superior. Las cuentas de una app ya no se ofrecen en webs abiertas dentro de ella. La lista se refresca al guardar desde otra app."
+}
