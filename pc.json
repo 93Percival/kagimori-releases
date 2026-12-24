@@ -1,0 +1,7 @@
+{
+ "version": "0.2.1",
+ "paquete": "kagimori-0.2.1-1-x86_64.pkg.tar.zst",
+ "sha256": "06a7764ccd0f0db48afa7d4723eba6bc0df77d766ab2d4493442bae2c554a8dd",
+ "firma": "MEUCIQCmgLm4TEH1eSJ6LGgP4VlxG6qBlFWchkig38JxOsglCAIgYi5FOCqkjaM0ZFrVUHZ14mrpre56AmGI+T5wlUDBbMc=",
+ "notas": "Rediseño más limpio, paleta rápida, colores y transparencia, copia cifrada automática, papelera, revisión de contraseñas, banco, carné y pasaporte, QR para vincular el móvil y lo copiado en el reloj."
+}
