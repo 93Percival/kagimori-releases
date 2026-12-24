@@ -1,7 +1,7 @@
 {
- "version": "0.6.0",
- "apk": "kagimori-0.6.0.apk",
- "size": 660875,
- "sha256": "01bcfc7f26e2b073bc98b6878aedb52cc78a8cc03ce640b51db2ef9ae3795364",
- "notes": "Añadir código: un botón en Códigos para guardar códigos 2FA nuevos con la cámara, desde una captura del QR o pegando la clave, en una cuenta nueva o en una que ya tengas. Instala la app del reloj desde el móvil, en Ajustes › Reloj."
+ "version": "0.7.0",
+ "apk": "kagimori-0.7.0.apk",
+ "size": 1019925,
+ "sha256": "4cea76cc8607a96eae7f973f454637706f73ccf526a6259be4ec266c93f6a748",
+ "notes": "Nuevo diseño, más pequeño y rápido, con menús flotantes, el color que quieras y transparencia. Copia cifrada automática, revisión de contraseñas débiles y repetidas, y papelera de 30 días. Vincula el PC con su QR. Arreglado el «no responde» con muchas cuentas. Trae la app del reloj 0.2.0: vuelve a instalarla en Ajustes › Reloj."
 }
