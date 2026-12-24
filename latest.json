@@ -1,7 +1,7 @@
 {
- "version": "0.5.0",
- "apk": "kagimori-0.5.0.apk",
- "size": 374093,
- "sha256": "64b767348fccca2ee88c57d0690d5ef4e652136c8dd014ed15f7f4c4cc519506",
- "notes": "Enlace con el PC: aprueba sudo, el bloqueo y las passkeys con la huella. Rellena tu dirección, tus datos y tus tarjetas en formularios. Cuentas bancarias, carnés y pasaportes, también de Bitwarden. Además, lo de la 0.3.0 y la 0.4.0: isla flotante, panel de huella propio, generador, passkeys, sincronización con Bitwarden, notas, tarjetas, documentos y carpetas."
+ "version": "0.6.0",
+ "apk": "kagimori-0.6.0.apk",
+ "size": 660875,
+ "sha256": "01bcfc7f26e2b073bc98b6878aedb52cc78a8cc03ce640b51db2ef9ae3795364",
+ "notes": "Añadir código: un botón en Códigos para guardar códigos 2FA nuevos con la cámara, desde una captura del QR o pegando la clave, en una cuenta nueva o en una que ya tengas. Instala la app del reloj desde el móvil, en Ajustes › Reloj."
 }
