@@ -1,7 +1,7 @@
 {
- "version": "0.7.0",
- "apk": "kagimori-0.7.0.apk",
- "size": 1019925,
- "sha256": "4cea76cc8607a96eae7f973f454637706f73ccf526a6259be4ec266c93f6a748",
- "notes": "Nuevo diseño, más pequeño y rápido, con menús flotantes, el color que quieras y transparencia. Copia cifrada automática, revisión de contraseñas débiles y repetidas, y papelera de 30 días. Vincula el PC con su QR. Arreglado el «no responde» con muchas cuentas. Trae la app del reloj 0.2.0: vuelve a instalarla en Ajustes › Reloj."
+ "version": "0.7.1",
+ "apk": "kagimori-0.7.1.apk",
+ "size": 1024085,
+ "sha256": "c59128507e143f76c224a6d4e207d6e456048063e321eeaead828fe0547a1a7b",
+ "notes": "Abre la isla desde un botón del móvil u otra app con el enlace kagimori://isla, o manteniendo pulsado el icono. Abre Kagimori del PC con la huella del móvil: necesita el PC 0.3.0 y se enciende allí, en Ajustes › Abrir Kagimori."
 }
