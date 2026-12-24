@@ -1,7 +1,7 @@
 {
- "version": "0.4.0",
- "paquete": "kagimori-0.4.0-1-x86_64.pkg.tar.zst",
- "sha256": "58e8160f53966d4ef4d12296ad94152c84b84c6658fd6859a9f9b8312f4b83ee",
- "firma": "MEUCIBWt7BKgROZJ3/iswVQFP7ufSi5mZqG04tgLcBTcESqZAiEA/D3tQRkZyegZTRHEGEtrxmg5flRF9kVRqUmffefb29E=",
- "notas": "Conecta con el móvil por Tailscale fuera de casa, deja elegir el puerto y, en Hyprland, impide las capturas de Kagimori si no las permites en Ajustes. Arregla el QR para vincular el móvil. Necesita Kagimori 0.8.0 en el móvil."
+ "version": "0.4.1",
+ "paquete": "kagimori-0.4.1-1-x86_64.pkg.tar.zst",
+ "sha256": "9865b2d9d7c2868334d1c59f4a01e61628137cb11b3ad7309e36dc9b2a3cd7db",
+ "firma": "MEQCIFXMX9/0Sw9HEwFgJL86drUxyuZqOO0zC4nQQCNNo+/PAiBmI/SZWocgMGVXriyGseEqSKbA3hnbGY+O11z5P3Ch9w==",
+ "notas": "Elige cuánto esperan los avisos: 1, 2, 10 minutos o sin límite, y para sudo 1 o 2 minutos. Está en Ajustes, Espera del móvil. El aviso sigue vivo si el móvil pierde la conexión un momento. Para cambiarlo desde el móvil necesita Kagimori 0.8.1."
 }
