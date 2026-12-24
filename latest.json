@@ -1,7 +1,7 @@
 {
- "version": "0.7.1",
- "apk": "kagimori-0.7.1.apk",
- "size": 1024085,
- "sha256": "c59128507e143f76c224a6d4e207d6e456048063e321eeaead828fe0547a1a7b",
- "notes": "Abre la isla desde un botón del móvil u otra app con el enlace kagimori://isla, o manteniendo pulsado el icono. Abre Kagimori del PC con la huella del móvil: necesita el PC 0.3.0 y se enciende allí, en Ajustes › Abrir Kagimori."
+ "version": "0.8.0",
+ "apk": "kagimori-0.8.0.apk",
+ "size": 1032277,
+ "sha256": "8ec6c9cbc68f422476e3ed2ad4276692e4bffc8a0c05589d501080989a47ad53",
+ "notes": "Llega a tu PC por Tailscale fuera de casa, solo o con la dirección y el puerto puestos a mano en Ajustes › PC › Dirección. Al vincular, también encuentra el PC por Tailscale (necesita el PC 0.4.0). Nuevo ajuste para permitir capturas de pantalla, apagado de serie."
 }
