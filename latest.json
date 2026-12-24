@@ -1,7 +1,7 @@
 {
- "version": "0.2.1",
- "apk": "kagimori-0.2.1.apk",
- "size": 128067,
- "sha256": "0aed0ad88f3dcc7f158dc15ec8e2da7ab99fe3472c0cc313cda7ae485cc97228",
- "notes": "Al aceptar «¿Guardar?» ya se abre la ventana en Android 14 o superior. Las cuentas de una app ya no se ofrecen en webs abiertas dentro de ella. La lista se refresca al guardar desde otra app."
+ "version": "0.5.0",
+ "apk": "kagimori-0.5.0.apk",
+ "size": 374093,
+ "sha256": "64b767348fccca2ee88c57d0690d5ef4e652136c8dd014ed15f7f4c4cc519506",
+ "notes": "Enlace con el PC: aprueba sudo, el bloqueo y las passkeys con la huella. Rellena tu dirección, tus datos y tus tarjetas en formularios. Cuentas bancarias, carnés y pasaportes, también de Bitwarden. Además, lo de la 0.3.0 y la 0.4.0: isla flotante, panel de huella propio, generador, passkeys, sincronización con Bitwarden, notas, tarjetas, documentos y carpetas."
 }
