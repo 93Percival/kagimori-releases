@@ -1,7 +1,7 @@
 {
- "version": "0.8.0",
- "apk": "kagimori-0.8.0.apk",
+ "version": "0.8.1",
+ "apk": "kagimori-0.8.1.apk",
  "size": 1032277,
- "sha256": "8ec6c9cbc68f422476e3ed2ad4276692e4bffc8a0c05589d501080989a47ad53",
- "notes": "Llega a tu PC por Tailscale fuera de casa, solo o con la dirección y el puerto puestos a mano en Ajustes › PC › Dirección. Al vincular, también encuentra el PC por Tailscale (necesita el PC 0.4.0). Nuevo ajuste para permitir capturas de pantalla, apagado de serie."
+ "sha256": "c9311a859018071f78b9ce837579acb7c2fb6704d005d21d9e641388cefb9fb7",
+ "notes": "Las peticiones del PC se quedan arriba, dentro de la app: si cierras el aviso sin querer, puedes contestarlas desde ahí, también con Kagimori bloqueado. En Ajustes › PC eliges cuánto esperan: sudo, 1 o 2 minutos; lo demás, 1, 2, 10 minutos o sin límite (necesita el PC 0.4.1). Si cambias de red, la petición no se pierde."
 }
