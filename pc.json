@@ -1,7 +1,7 @@
 {
- "version": "0.4.1",
- "paquete": "kagimori-0.4.1-1-x86_64.pkg.tar.zst",
- "sha256": "9865b2d9d7c2868334d1c59f4a01e61628137cb11b3ad7309e36dc9b2a3cd7db",
- "firma": "MEQCIFXMX9/0Sw9HEwFgJL86drUxyuZqOO0zC4nQQCNNo+/PAiBmI/SZWocgMGVXriyGseEqSKbA3hnbGY+O11z5P3Ch9w==",
- "notas": "Elige cuánto esperan los avisos: 1, 2, 10 minutos o sin límite, y para sudo 1 o 2 minutos. Está en Ajustes, Espera del móvil. El aviso sigue vivo si el móvil pierde la conexión un momento. Para cambiarlo desde el móvil necesita Kagimori 0.8.1."
+ "version": "0.4.2",
+ "paquete": "kagimori-0.4.2-1-x86_64.pkg.tar.zst",
+ "sha256": "98ac0beb6c0f8d8d4fcb6e35f0e4264e06df4a4dbb5e65bd2d0fc127210ac2a9",
+ "firma": "MEUCIQDkCZloC62CynV7mYeC1uWfY9O+tAuqi5RV+zzjJPxjygIgZ9ZIjDJB58gT71RLFNUybRp+1SqoJQog496b5XnEw+4=",
+ "notas": "Los favoritos salen fijados arriba de la lista. Desde el móvil puedes ampliar el tiempo de una petición: sudo hasta 2 minutos en total y lo demás hasta 10. Si el móvil está dormido, se le esperan 10 segundos antes de pedir la contraseña. Para ampliar desde el móvil necesita Kagimori 0.8.2."
 }
